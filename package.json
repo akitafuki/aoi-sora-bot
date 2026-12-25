@@ -34,7 +34,7 @@
     "eslint": "^10.7.0",
     "globals": "^17.0.0",
     "jest": "^30.4.2",
-    "prisma": "^7.3.0",
+    "prisma": "^8.0.0",
     "ts-jest": "^29.4.11",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-7": "npm:typescript@^7.0.2",
